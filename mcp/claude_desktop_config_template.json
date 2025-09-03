@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "brandService": {
+      "command": "ssh",
+      "args": [
+        "-T",
+        "ubuntu@YOUR_SERVER_IP",
+        "bash",
+        "/home/ubuntu/mcp_project/mcp/start-mcp-server.sh"
+      ],
+      "env": {
+        "API_BASE_URL": "YOUR_API_BASE_URL",
+        "API_KEY": "YOUR_API_KEY",
+        "API_DOMAIN": "YOUR_API_DOMAIN",
+        "MCP_TOOL_TIMEOUT_MS": "15000"
+      }
+    }
+  }
+}

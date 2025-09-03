@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "brandService": {
+      "command": "ssh",
+      "args": [
+        "-T",
+        "ubuntu@202.65.155.125",
+        "bash",
+        "/home/ubuntu/mcp_project/mcp/start-mcp-server.sh"
+      ],
+      "env": {
+        "API_BASE_URL": "http://202.65.155.125:8080/myapp",
+        "API_KEY": "rivo9_-c969547995617fa97a5e5aad79c11c3834f69893c783bf13094a4eb9c0b4a85d7b2209a12125aaae8d0edc487db27f69",
+        "API_DOMAIN": "tyedukondalu-brandsnap.com",
+        "MCP_TOOL_TIMEOUT_MS": "15000"
+      }
+    }
+  }
+}
